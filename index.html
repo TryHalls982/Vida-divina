@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vida Divina | Bienestar Superior</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <style>
+        :root {
+            --gold: #d4af37;
+            --light-gold: #f2d06b;
+            --black: #0a0a0a;
+            --glass: rgba(255, 255, 255, 0.03);
+        }
+
+        body {
+            background: var(--black);
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            background-image: radial-gradient(circle at top, #1a1a1a 0%, #000 100%);
+            scroll-behavior: smooth;
+        }
+
+        .container { max-width: 480px; margin: 0 auto; padding: 40px 20px; text-align: center; }
+
+        /* Header Premium */
+        .logo {
+            font-family: 'Cinzel', serif;
+            color: var(--gold);
+            font-size: 2.5rem;
+            letter-spacing: 5px;
+            margin-bottom: 5px;
+            text-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+        }
+        .subtitle {
+            font-size: 0.7rem;
+            letter-spacing: 4px;
+            color: var(--gold);
+            text-transform: uppercase;
+            margin-bottom: 40px;
+            opacity: 0.8;
+        }
+
+        /* Sección de Confianza Rápida */
+        .trust-bar {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 40px;
+            background: var(--glass);
+            padding: 15px;
+            border-radius: 15px;
+            border: 1px solid rgba(212, 175, 55, 0.1);
+        }
+        .trust-item { font-size: 0.65rem; color: var(--gold); text-transform: uppercase; letter-spacing: 1px; }
+
+        /* Tarjetas de Producto */
+        .card {
+            background: var(--glass);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            border-radius: 25px;
+            padding: 30px;
+            margin-bottom: 35px;
+            backdrop-filter: blur(10px);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: var(--gold);
+            box-shadow: 0 15px 35px rgba(212, 175, 55, 0.15);
+        }
+
+        /* TUS IMÁGENES (No cambiar src) */
+        .card img {
+            width: 100%;
+            height: 280px;
+            object-fit: contain;
+            margin-bottom: 20px;
+            filter: drop-shadow(0 10px 15px rgba(0,0,0,0.5));
+        }
+
+        .card h3 { font-family: 'Cinzel', serif; color: var(--gold); font-size: 1.5rem; margin: 10px 0; }
+        .price { font-size: 1.4rem; font-weight: 700; color: #fff; display: block; margin-bottom: 15px; }
+        .desc { font-size: 0.85rem; opacity: 0.7; line-height: 1.6; margin-bottom: 20px; }
+
+        /* Botón de WhatsApp Mejorado */
+        .whatsapp-btn {
+            background: linear-gradient(45deg, #d4af37, #f2d06b);
+            color: #000;
+            text-decoration: none;
+            padding: 22px;
+            border-radius: 50px;
+            display: block;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-top: 20px;
+            box-shadow: 0 10px 25px rgba(212, 175, 55, 0.4);
+            transition: 0.3s;
+        }
+        .whatsapp-btn:hover { transform: scale(1.03); filter: brightness(1.1); }
+
+        /* Sección de Garantía */
+        .guarantee-box {
+            margin-top: 50px;
+            padding: 30px;
+            border-top: 1px solid rgba(212, 175, 55, 0.2);
+        }
+        .guarantee-box h4 { color: var(--gold); font-family: 'Cinzel', serif; margin-bottom: 10px; }
+        .guarantee-box p { font-size: 0.8rem; opacity: 0.6; }
+
+        footer { margin-top: 40px; font-size: 0.7rem; opacity: 0.4; letter-spacing: 2px; padding-bottom: 40px; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header class="animate__animated animate__fadeIn">
+            <div class="logo">VIDA DIVINA</div>
+            <div class="subtitle">Bienestar • Vitalidad • Pureza</div>
+        </header>
+
+        <div class="trust-bar animate__animated animate__fadeInUp">
+            <div class="trust-item">🚚 Envío Rápido</div>
+            <div class="trust-item">🌿 100% Orgánico</div>
+            <div class="trust-item">💎 Calidad Premium</div>
+        </div>
+
+        <div class="product-grid">
+            
+            <div class="card animate__animated animate__fadeInUp" style="animation-delay: 0.2s;">
+                <img src="https://i.ibb.co/jZRKMZNR/Tedivina.png" alt="Té Divina">
+                <h3>TÉ DIVINA</h3>
+                <span class="price">€25.00</span>
+                <p class="desc">El detox #1 del mundo. Limpia tu organismo de forma natural con 12 ingredientes orgánicos certificados.</p>
+            </div>
+
+            <div class="card animate__animated animate__fadeInUp" style="animation-delay: 0.4s;">
+                <img src="https://i.ibb.co/7tfTjxVm/IMG-20260211-132553.png" alt="Life">
+                <h3>Cápsulas LIFE</h3>
+                <span class="price">€90.00</span>
+                <p class="desc">Control de peso avanzado. Acelera tu metabolismo y transforma tu energía de manera natural y segura.</p>
+            </div>
+
+            <div class="card animate__animated animate__fadeInUp" style="animation-delay: 0.6s;">
+                <img src="https://i.ibb.co/tTMdNcbt/Venus.png" alt="Venus">
+                <h3>Cápsulas VENUS</h3>
+                <span class="price">€90.00</span>
+                <p class="desc">Equilibrio y esplendor femenino. Diseñadas para regular el bienestar hormonal y realzar tu vitalidad.</p>
+            </div>
+
+            <div class="card animate__animated animate__fadeInUp" style="animation-delay: 0.8s;">
+                <img src="https://i.ibb.co/d0vgzHDL/IMG-20260211-132623.png" alt="Mars">
+                <h3>Cápsulas MARS</h3>
+                <span class="price">€90.00</span>
+                <p class="desc">Potencia y energía masculina. Refuerza tu rendimiento físico y vitalidad con extractos botánicos de élite.</p>
+            </div>
+
+        </div>
+
+        <div class="guarantee-box">
+            <h4>Compromiso de Calidad</h4>
+            <p>Nuestros suplementos son fabricados bajo los estándares más estrictos para asegurar pureza y resultados reales en tu salud.</p>
+        </div>
+
+        <a href="https://wa.me/34643011792?text=Hola,%20vengo%20de%20tu%20página%20y%20me%20gustaría%20una%20asesoría%20sobre%20los%20productos." class="whatsapp-btn">
+            Solicitar Asesoría Premium
+        </a>
+
+        <footer>
+            AFILIADO INDEPENDIENTE: NÉLIDA LONDOÑO<br>
+            EUROPA 2026 • VIDA DIVINA LLC
+        </footer>
+    </div>
+
+</body>
+</html>
